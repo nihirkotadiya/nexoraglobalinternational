@@ -81,6 +81,86 @@ export const products: Product[] = [
     exportAvailability: ["UAE", "Saudi Arabia", "USA", "UK", "Netherlands"],
     icon: "Wheat",
   },
+  {
+    slug: "garlic-powder",
+    name: "Garlic Powder",
+    category: "agricultural-products",
+    image: "/garlic_powder.jpg",
+    shortDescription:
+      "Premium dehydrated garlic powder with strong aroma and consistent flavor for culinary, food-processing, and seasoning applications.",
+    description:
+      "Our Garlic Powder is prepared from carefully selected, mature garlic bulbs that are cleaned, peeled, uniformly dehydrated, and finely milled under controlled hygienic conditions. It delivers the warm, savory character of fresh garlic with the convenience of a free-flowing powder, making it ideal for spice blends, sauces, soups, marinades, snack seasoning, ready meals, and processed foods. Every batch is screened for particle size, aroma, moisture, and microbiological quality. The result is a clean, consistent ingredient supplied with reliable export documentation for importers, food manufacturers, and private-label brands.",
+    specifications: [
+      { label: "Botanical Name", value: "Allium sativum" },
+      { label: "Mesh Size", value: "80 - 100 mesh (custom available)" },
+      { label: "Moisture", value: "Max 6%" },
+      { label: "Shelf Life", value: "24 months" },
+    ],
+    packaging: "20kg / 25kg food-grade kraft bags with inner poly liner",
+    minimumOrder: "500 kilograms",
+    exportAvailability: ["UAE", "Saudi Arabia", "USA", "UK", "Malaysia"],
+    icon: "Wheat",
+  },
+  {
+    slug: "onion-powder",
+    name: "Onion Powder",
+    category: "agricultural-products",
+    image: "/onion_powder.jpg",
+    shortDescription:
+      "Finely milled dehydrated onion powder offering balanced sweetness and aroma for seasonings and savory food formulations.",
+    description:
+      "Our Onion Powder is produced from high-quality, mature onions sourced from established agricultural regions and processed using carefully controlled drying and milling methods. It provides a convenient, long-lasting onion flavor with consistent color, aroma, and particle size for soups, gravies, sauces, spice mixes, bakery fillings, marinades, snack foods, and instant meal products. The powder is free from unnecessary additives and is handled in hygienic, export-ready facilities. Each lot is checked for moisture, mesh consistency, color, and microbiological compliance before packing for domestic or international distribution.",
+    specifications: [
+      { label: "Botanical Name", value: "Allium cepa" },
+      { label: "Mesh Size", value: "80 - 100 mesh (custom available)" },
+      { label: "Moisture", value: "Max 7%" },
+      { label: "Shelf Life", value: "24 months" },
+    ],
+    packaging: "20kg / 25kg food-grade kraft bags with inner poly liner",
+    minimumOrder: "500 kilograms",
+    exportAvailability: ["UAE", "Saudi Arabia", "USA", "UK", "Singapore"],
+    icon: "Wheat",
+  },
+  {
+    slug: "moringa-tea",
+    name: "Moringa Tea",
+    category: "food-beverages",
+    image: "/moringa_powder.jpg",
+    shortDescription:
+      "Naturally aromatic moringa leaf tea, carefully dried and packed for soothing herbal infusions and wellness beverage brands.",
+    description:
+      "Our Moringa Tea is crafted from tender Moringa oleifera leaves harvested at the appropriate growth stage and dried under controlled conditions to help preserve their fresh green character and delicate herbal aroma. The leaves are cleaned and prepared for loose-leaf or tea-bag applications, making the tea suitable for wellness brands, cafés, retailers, and health-focused beverage manufacturers. Offered in whole-leaf or cut form, this product combines a clean, naturally earthy cup profile with a smooth finish. Quality checks cover moisture, cleanliness, appearance, and microbiological safety, with customized packing options available for bulk and private-label programs.",
+    specifications: [
+      { label: "Botanical Name", value: "Moringa oleifera" },
+      { label: "Leaf Form", value: "Whole leaf or cut & dried; custom packing available" },
+      { label: "Moisture", value: "Max 8%" },
+      { label: "Shelf Life", value: "18 - 24 months" },
+    ],
+    packaging: "Bulk 10kg / 20kg lined cartons; 50g to 500g retail packs on request",
+    minimumOrder: "200 kilograms",
+    exportAvailability: ["UAE", "UK", "USA", "Canada", "Netherlands"],
+    icon: "Coffee",
+  },
+  {
+    slug: "red-chilli-powder",
+    name: "Red Chilli Powder",
+    category: "agricultural-products",
+    image: "/red_chilli_powder.jpg",
+    shortDescription:
+      "Vibrant, finely ground red chilli powder with customizable heat and particle size for spices and global food applications.",
+    description:
+      "Our Red Chilli Powder is made from premium dried chillies that are cleaned, graded, and ground to deliver a bright red appearance, rich pepper aroma, and reliable heat level. Suitable for retail spice lines, ready-made blends, sauces, marinades, snack seasonings, food manufacturing, and hospitality use, it is available in mild, medium, or hot specifications according to buyer requirements. Controlled processing supports uniform color and particle consistency across batches, while moisture and microbiological checks help ensure stable storage and dependable export performance. Private-label and custom packaging options can be developed to match market needs.",
+    specifications: [
+      { label: "Botanical Name", value: "Capsicum annuum" },
+      { label: "Mesh Size", value: "40 - 80 mesh (custom available)" },
+      { label: "Moisture", value: "Max 10%" },
+      { label: "Shelf Life", value: "24 months" },
+    ],
+    packaging: "20kg / 25kg food-grade kraft bags with inner poly liner",
+    minimumOrder: "500 kilograms",
+    exportAvailability: ["UAE", "Saudi Arabia", "USA", "UK", "South Africa"],
+    icon: "Wheat",
+  },
 ];
 
 export function getProductBySlug(slug: string) {
